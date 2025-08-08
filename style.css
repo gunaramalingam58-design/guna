@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: cursive;
+}
+
+/* !imp HEADER SECTION */
+
+header{
+    width: 100%;
+    background: #555;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    
+}
+
+header .logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.header-items ul {
+    list-style-type: none;
+    display: flex;   
+}
+.header-items ul li{
+    margin: 0 30px;
+}
+
+.header-items ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+.header-items ul li a:hover{
+    color: rgb(230, 116, 17);
+}
+
+/* !imp HERO SECTION */
+
+.hero{
+    background: url('Bannerr.jpg') center/cover no-repeat;
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+   
+    padding: 0 20px;
+    }
+
+.hero-text h1{
+    font-size: 80px;
+    margin-bottom: 20px;
+     color: white;
+}
+
+.hero-text p{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.btn{
+    display: inline-block;
+    background: black;
+    color: yellow;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 10px 25px;
+    font-size: 18px;
+}
+.btn:hover{
+    opacity: 0.5;
+}
+
+
+/* !imp Room section */
+
+.rooms{
+    padding: 100px 50px;
+    text-align: center;
+    background:salmon;
+}
+
+.rooms h2{
+    font-size: 50px;
+    margin-bottom: 45px;
+    margin-top: 50px;
+}
+.room-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+.room-card{
+   
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 300px;
+    transition: transform 0.3s ease;
+}
+
+
+.room-card:hover{
+    transform: scale(1.05);
+}
+
+.room-card img{
+    width: 100%;
+   height: 200px;
+    object-fit: cover;
+}
+
+.room-card h3{
+    margin: 15px 0 15px;
+    color: royalblue;
+}
+
+.room-card p{
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #555;
+}
+
+
+/* !imp Facility Section */
+
+.facilities{
+    padding: 80px 50px;
+    text-align: center;
+    background-color: teal;
+    
+}
+
+.facilities h2{
+    font-size: 50px;
+    margin-bottom: 50px;
+    color:red;
+}
+
+.facility-container{
+    justify-content: center;
+    
+}
+
+.facility-box{
+    background: #ffb400;
+    padding: 20px 40px;
+    border-radius: 8px;
+    font-size: 18px;
+    color: #333;
+    margin: 10px 400px 10px 400px;
+    transition: background 0.3s ease;
+}
+
+.facility-box:hover{
+   color: red;
+    opacity: 0.9;
+    background: springgreen;
+}
+
+/* !imp Contact Section */
+
+.contact{
+    padding: 170px 50px;
+    text-align: center;
+    background: #050101;
+    color: yellow;
+}
+
+.contact h2{
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #f9f9f9;
+}
+
+.contact p{
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/* !imp FOOTER */
+
+footer{
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+}
+
+footer a{
+    color: #ffb400;
+    text-decoration: none;
+}
+
+footer a:hover{
+    color: white;
+}
+
+@media(max-width:768px){
+    header{
+        flex-direction: column;
+    }
+    .room-container{
+        flex-direction: column;
+        align-items:center;
+    }
+    .facility-container{
+        flex-direction: column;
+    }
+    .hero-text h1{
+        font-size: 32px;
+    }
+}
